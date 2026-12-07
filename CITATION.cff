@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+title: The Forester Portfolio
+message: >-
+  If you reference this portfolio, please cite it using the
+  metadata below.
+type: dataset
+authors:
+  - family-names: Blaisdell
+    given-names: Alex
+year: 2026
+version: Public release, 6 December 2026
+date-released: 2026-12-06
+license: CC-BY-4.0
+repository-code: https://github.com/alexblaisdell5761/forester-portfolio
+abstract: >-
+  An open-source register of patent-format design documents,
+  published free for everyone, always, and dedicated to Sterling
+  and Phoenix. The documents are patent-format disclosures written
+  to stand as prior art; they are not filed applications, and they
+  describe concept and design work rather than validated
+  engineering unless a document states a test result.
