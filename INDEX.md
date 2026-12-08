@@ -3,7 +3,8 @@
 Compiled 6 December 2026 for the public release, from Master Register Rev 4
 (3 Sep 2026, **GOVERNING** issue, published here as a public issue), the later
 register issues held in the private record, the Revision Status Ledger of
-19 Sep 2026, and the files themselves.
+19 Sep 2026, and the files themselves. Updated 8 December 2026 with the
+Master Register addendum of that date, which enters SP-126 to SP-145.
 
 Stamps: `P` Proposed · `F` Finished on the stated core · `S` Story ·
 `Q` Quarantine · `Á` Autobiography (never stamped) · `RESERVED` number held, no
@@ -13,8 +14,8 @@ development · `RETIRED` withdrawn from the free pool, never reissued ·
 Addendum Rev 7 prior-art results and apply to `P` claims only; they never move
 an `F` on a core.
 
-**115 documents:** 54 in `dockets/`, 46 in `dockets/founding-series/`,
-9 in `support/`, 6 in `register/`.
+**134 documents:** 72 in `dockets/`, 46 in `dockets/founding-series/`,
+9 in `support/`, 7 in `register/`.
 
 ---
 
@@ -199,9 +200,41 @@ are held in the private record; their engineering entries are reproduced here.
 | SP-122 | The Bezel | P | — | Issued 14 Sep 2026 by a register addendum held in the private record; engineering docket pending |
 | SP-123 | The Reaction | P | — | Issued 14 Sep 2026 by a register addendum held in the private record; engineering docket pending |
 | SP-124 | The Tendon | P | — | Issued 14 Sep 2026 by a register addendum held in the private record; engineering docket pending |
-| SP-125 | PHASE-M thermal hybrid motorcycle | WITHDRAWN | — | Issued 20 Sep 2026 by its own docket set; withdrawn on physics 22 Sep 2026 after outside review; number retired. Entry owed to the next register revision |
+| SP-125 | PHASE-M thermal hybrid motorcycle | WITHDRAWN | — | Issued 20 Sep 2026 by its own docket set; withdrawn on physics 22 Sep 2026 after outside review; number retired. Entered by the register addendum of 8 Dec 2026 |
 
-**Engineering ceiling: SP-125 (withdrawn). Next free number: SP-126.** SP-117,
+---
+
+## Register entries — SP-126 to SP-145
+
+Entered `P` by the Master Register addendum of 8 Dec 2026, in docket order,
+from the overnight invention runs of 6 and 7 Dec 2026. Each docket is Rev 1:
+corrected before entry (physics, safety framing, dates and citations), with a
+revision note listing the changes. None has been bench-tested.
+
+| No. | Title | Stamp / status | File(s) | Notes |
+| :-- | :-- | :-- | :-- | :-- |
+| SP-126 | The Pitch — blower blade-pass tone read by phone | P | `SP-126_The_Pitch_Rev1_8Dec2026.docx` | Grade A. Read Google US 9,092,040 claim 1 before relying on it |
+| SP-127 | The Sounding — chirp echoes locate duct-branch faults | P | `SP-127_The_Sounding_Rev1_8Dec2026.docx` | Grade A |
+| SP-128 | The Collar — flare-joint leak witness with a latching flag | P | `SP-128_The_Collar_Rev1_8Dec2026.docx` | Grade B. Rev 1 adds a relief valve that holds the chamber near 20 kPa |
+| SP-129 | The Chopper — phone barometer switched between port and room | P | `SP-129_The_Chopper_Rev1_8Dec2026.docx` | Grade B |
+| SP-130 | The Echo — acoustic pulse sizes a line set and finds kinks | P | `SP-130_The_Echo_Rev1_8Dec2026.docx` | Grade B. A charged line needs a pressure-rated transducer; active AcousticEye patents to read |
+| SP-131 | The Margin — cold tab trips a wet label before the boot sweats | P | `SP-131_The_Margin_Rev1_8Dec2026.docx` | Grade B |
+| SP-132 | The Song — far-end braze-purge whistle | P | `SP-132_The_Song_Rev1_8Dec2026.docx` | Grade B. Rev 1 sizes the orifices for jet speed |
+| SP-133 | The Tally — condensate tipping-bucket counter | P | `SP-133_The_Tally_Rev1_8Dec2026.docx` | Grade B |
+| SP-134 | The Crown — run-capacitor bulge flag that leaves the lid free | P | `SP-134_The_Crown_Rev1_8Dec2026.docx` | Grade C. The lapsed Gupta/Mader patent covers the core idea |
+| SP-135 | The Crest — crawlspace crest line with duration pellets | P | `SP-135_The_Crest_Rev1_8Dec2026.docx` | Grade C |
+| SP-136 | Fan-or-Towel Card — passive heat-safety card | P | — | **Held** from release pending the inventor's scope check against the medical exclusion; kept in the private record |
+| SP-137 | Rain Memory — leaky-vessel landslide rain alarm | P | `SP-137_Rain_Memory_Rev1_8Dec2026.docx` | Buildable now. Supplementary warning only |
+| SP-138 | Bag Check — seal test for hermetic grain bags | P | `SP-138_Bag_Check_Rev1_8Dec2026.docx` | Buildable now |
+| SP-139 | Blight Clock — salt-wick late-blight card | P | `SP-139_Blight_Clock_Rev1_8Dec2026.docx` | Buildable. US 4,098,120 is close prior art; Clariant US 8,671,739 to clear before laminating |
+| SP-140 | Cool Earth Bed — ground-cooled sleeping mat | P | `SP-140_Cool_Earth_Bed_Rev1_8Dec2026.docx` | Buildable to test |
+| SP-141 | River Bell — mechanical rate-of-rise flood bell | P | `SP-141_River_Bell_Rev1_8Dec2026.docx` | Buildable now. Supplementary warning only |
+| SP-142 | Mud Pin — earthen-wall softening flag | P | `SP-142_Mud_Pin_Rev1_8Dec2026.docx` | Speculative. Supplementary warning only |
+| SP-143 | Shade Clock — passive work-rest timer | P | — | **Held**, as SP-136 |
+| SP-144 | Cool Commons — shared ground loop for sleeping mats | P | `SP-144_Cool_Commons_Rev1_8Dec2026.docx` | Speculative |
+| SP-145 | Tattletale — isotope-coded refrigerant tracing | P | `SP-145_Tattletale_Rev1_8Dec2026.docx` | Speculative, policy scale |
+
+**Engineering ceiling: SP-145. Next free number: SP-146.** SP-117,
 SP-118 and SP-125 must never be reissued. SP-100 is reserved.
 
 ---
@@ -323,6 +356,7 @@ their founding-art names. Rows without a file are kept by number only.
 | Addendum Rev 8 | `Forester_Master_Register_Addendum_Rev8_3Sep2026_GOVERNING (A-tier 001-009).pdf` | **GOVERNING** (Á-001 to Á-009) |
 | Addendum Rev 8 (first issue) | `Forester_Master_Register_Addendum_Rev8_3Sep2026_FIRST-ISSUE_SUPERSEDED-SAME-DAY (A-tier 001-007 only).pdf` | Superseded the same day |
 | Buildability Triage Rev 1 | `Forester_Buildability_Triage_Rev1_3Sep2026_PUBLIC-ISSUE_6Dec2026.pdf` | Sorts the register by what can go on a bench. Public issue |
+| Addendum of 8 Dec 2026 | `Forester_Master_Register_Addendum_8Dec2026_SP-126_to_SP-145.pdf` | Enters SP-126 to SP-145 and records the withdrawal of SP-125 |
 | Master Register Rev 5, Rev 6; addenda of 10 Sep and 14 Sep 2026 | — | Held in the private record: they carry commercial content. Their engineering entries are in the tables above |
 
 ---
@@ -334,6 +368,7 @@ their founding-art names. Rows without a file are kept by number only.
 | Eighteen medical and biological documents — founding art #002, #007, #012, #014, #017, #031, #032, one #035 file, #037, #038, #042, #056, #060, #067, #081, the legacy SP2-1 document, PIL-005 and PIL-007 | The medical exclusion: the portfolio does not publish medicine, therapy, human physiology, gene editing or biological modification. Kept by number only |
 | Founding art #053, Field Guide Vol II | Held until a safety-reviewed Rev 2 exists |
 | The August 2026 revision of SP-058 | Held under the medical exclusion until its application lines are revised |
+| SP-136 Fan-or-Towel Card and SP-143 Shade Clock | Numbered and entered `P`; held pending the inventor's scope check against the medical exclusion |
 | Register issues carrying commercial content | Held in the private record |
 | The Á tier and the US-PDLSD inquiry line | Separate tiers, not engineering dockets |
 | Novels, concept art, business records | Not portfolio material |
@@ -343,8 +378,8 @@ their founding-art names. Rows without a file are kept by number only.
 ## Open items
 
 1. **A public-safe register consolidation is owed.** It will carry SP-099 to
-   SP-125 without commercial content, enter the withdrawal of SP-125, and
-   record this release.
+   SP-145 without commercial content and record this release. The withdrawal
+   of SP-125 was entered by the addendum of 8 Dec 2026.
 2. **Current revisions not yet in the source folder.** Issued, with a current
    revision that has not reached the repository: SP-063, SP-069, SP-070,
    SP-073, SP-076, the SP-079 docket, SP-082, SP-089, SP-091 Rev 2,
@@ -359,6 +394,9 @@ their founding-art names. Rows without a file are kept by number only.
    exclusion bars; **founding art #053** needs a safety-reviewed Rev 2.
 7. **Founding art #076** (Solar Gravitational Telescope) needs a prior-art note:
    the physics is real and decades of published work precede it.
+8. **Scope check for SP-136 and SP-143.** Both turn heat-stress research into
+   actions. The inventor rules whether they fall under the medical exclusion;
+   if either does, it is stamped `WITHDRAWN` and its number is never reissued.
 
 ---
 

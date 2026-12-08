@@ -10,6 +10,19 @@ below it.
 > begins at the same point. Those entries are therefore not reconstructed here
 > rather than invented. The recorded history begins with Rev 3.
 
+## Addendum SP-126 to SP-145 — 8 Dec 2026
+
+- Twenty engineering dockets from the overnight invention runs of 6 and 7 Dec
+  2026 enter `P` at Rev 1, in docket order: SP-126 The Pitch through SP-145
+  Tattletale.
+- Each was corrected before entry — physics, safety framing, dates and
+  citations — and its revision note lists the changes. Citations that could not
+  be confirmed were withdrawn or marked unconfirmed.
+- SP-136 Fan-or-Towel Card and SP-143 Shade Clock are held from public release
+  pending the inventor's scope check against the medical exclusion.
+- Records the withdrawal of SP-125, the entry owed since 22 Sep 2026.
+- Engineering ceiling becomes SP-145; next free SP-146.
+
 ## SP-125 — 20 and 22 Sep 2026
 
 - SP-125, the PHASE-M thermal hybrid motorcycle, was issued `P` by its own
@@ -110,6 +123,33 @@ numbering collisions where the Family Tree had flagged two.
 ---
 
 ## Repository history
+
+### 8 Dec 2026 — SP-126 to SP-145 filed
+
+**Added** the register addendum of 8 Dec 2026 to `register/` and eighteen Rev 1
+dockets to `dockets/`. The twenty dockets were drafted on 6 and 7 Dec 2026 and
+revised on 8 Dec 2026 before filing:
+
+- **Physics.** The Collar gains a relief valve (a slow leak would otherwise
+  build toward the refrigerant's saturation pressure); The Echo needs a
+  pressure-rated transducer on a charged line; The Margin's tab is tuned to
+  1–2 °F below the boot; The Song's orifices are sized for jet speed; the
+  Blight Clock's stain is calibrated against logged Hutton hours instead of
+  read as hours; The Crown leaves the capacitor lid free; Cool Earth Bed's body
+  heat is corrected to about 70 W and its mat kept above the dew point.
+- **Safety framing.** The warning devices are stated as supplementary, with
+  monthly tests and screens; the heat-safety card is banded for the most
+  vulnerable users and tells anyone unwell to get cooler and get help.
+- **Citations.** Each was re-checked on 8 Dec 2026. Those that could not be
+  confirmed were withdrawn or marked unconfirmed; new close prior art was added
+  where found (US 4,098,120 for the Blight Clock).
+- **Dates.** The drafts said 8 Dec 2026; they were written on 7 Dec 2026.
+
+SP-136 and SP-143 are numbered and entered but not added to the tree until the
+scope check is decided.
+
+**Counts.** 134 documents: 72 in `dockets/`, 46 in `dockets/founding-series/`,
+9 in `support/`, 7 in `register/`.
 
 ### 6 Dec 2026 — Prepared for public release
 
