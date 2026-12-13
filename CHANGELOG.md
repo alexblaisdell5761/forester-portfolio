@@ -10,6 +10,20 @@ below it.
 > begins at the same point. Those entries are therefore not reconstructed here
 > rather than invented. The recorded history begins with Rev 3.
 
+## Addendum SP-146 to SP-178 — 13 Dec 2026
+
+- Two invention runs on 13 Dec 2026, Forester 150 and Forester Space 100, left
+  46 ideas that looked new. Each got an independent physics read, and 38 got
+  fresh prior-art searches aimed at closer art the runs might have missed.
+- Thirty-three enter `P` at Rev 0, in run order: SP-146 The Periscope through
+  SP-178 The Moon Cadweld. Each is a register line carrying the run's
+  description and the check; its engineering docket is pending. Eleven stand
+  only with a fix written into the entry.
+- Thirteen are not entered: five already exist, four fail on physics, geometry
+  or what they measure, and four are too slight or a close transfer of a
+  standard device. No number was issued to them.
+- Engineering ceiling becomes SP-178; next free SP-179.
+
 ## Addendum SP-126 to SP-145 — 8 Dec 2026
 
 - Twenty engineering dockets from the overnight invention runs of 6 and 7 Dec
@@ -123,6 +137,15 @@ numbering collisions where the Family Tree had flagged two.
 ---
 
 ## Repository history
+
+### 13 Dec 2026 — Addendum SP-146 to SP-178 filed
+
+**Added** the register addendum of 13 Dec 2026 to `register/`. It enters
+SP-146 to SP-178 as register lines; no docket files exist for them yet.
+`INDEX.md` gains their rows and the new ceiling, SP-178.
+
+**Counts.** 135 documents: 72 in `dockets/`, 46 in `dockets/founding-series/`,
+9 in `support/`, 8 in `register/`.
 
 ### 8 Dec 2026 — SP-126 to SP-145 filed
 

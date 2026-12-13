@@ -4,7 +4,8 @@ Compiled 6 December 2026 for the public release, from Master Register Rev 4
 (3 Sep 2026, **GOVERNING** issue, published here as a public issue), the later
 register issues held in the private record, the Revision Status Ledger of
 19 Sep 2026, and the files themselves. Updated 8 December 2026 with the
-Master Register addendum of that date, which enters SP-126 to SP-145.
+Master Register addendum of that date, which enters SP-126 to SP-145, and
+13 December 2026 with the addendum that enters SP-146 to SP-178.
 
 Stamps: `P` Proposed · `F` Finished on the stated core · `S` Story ·
 `Q` Quarantine · `Á` Autobiography (never stamped) · `RESERVED` number held, no
@@ -14,8 +15,8 @@ development · `RETIRED` withdrawn from the free pool, never reissued ·
 Addendum Rev 7 prior-art results and apply to `P` claims only; they never move
 an `F` on a core.
 
-**134 documents:** 72 in `dockets/`, 46 in `dockets/founding-series/`,
-9 in `support/`, 7 in `register/`.
+**135 documents:** 72 in `dockets/`, 46 in `dockets/founding-series/`,
+9 in `support/`, 8 in `register/`.
 
 ---
 
@@ -234,8 +235,60 @@ revision note listing the changes. None has been bench-tested.
 | SP-144 | Cool Commons — shared ground loop for sleeping mats | P | `SP-144_Cool_Commons_Rev1_8Dec2026.docx` | Speculative |
 | SP-145 | Tattletale — isotope-coded refrigerant tracing | P | `SP-145_Tattletale_Rev1_8Dec2026.docx` | Speculative, policy scale |
 
-**Engineering ceiling: SP-145. Next free number: SP-146.** SP-117,
+---
+
+## Register entries — SP-146 to SP-178
+
+Entered `P` at Rev 0 by the Master Register addendum of 13 Dec 2026, in run
+order, from the two invention runs of 13 Dec 2026: Forester 150 (run items
+written F150-nnn) and Forester Space 100 (S100-nnn). Each entry is a register
+line carrying the run's description and a validity check; its engineering
+docket is pending, as SP-119 to SP-124 were issued before theirs. Where a fix
+is noted, the entry stands only with the fix. None has been bench-tested. Run
+numbers are not register numbers: The Tip Tell, run item F150-146, is SP-159.
+
+| No. | Title | Stamp / status | File(s) | Notes |
+| :-- | :-- | :-- | :-- | :-- |
+| SP-146 | The Periscope — attic overflow-pan flag at the hallway grille | P | — | F150-001. Buildable now. Docket pending |
+| SP-147 | The Frost Latch — mechanical record of a coil freeze | P | — | F150-003. Buildable to test. Fix: ice nucleator and a tuned trip point. Docket pending |
+| SP-148 | The Chair Witness — rebar chair that records overload | P | — | F150-028. Buildable to test. Docket pending |
+| SP-149 | The Weep Flag — latching witness that a weep hole drained | P | — | F150-034. Buildable now. Docket pending |
+| SP-150 | The Bracket Witness — maximum-settlement scale at a pier bracket | P | — | F150-035. Buildable to test. Fix: reads against an unloaded deep anchor, not the pier shaft. Docket pending |
+| SP-151 | The 90 Tag — concrete age tag that runs faster when hot | P | — | F150-036. Buildable to test. Fix: insulated pocket on the drum, not the ticket. Docket pending |
+| SP-152 | The Sediment Knock — water-heater popping scored by phone | P | — | F150-041. Buildable to test. Sibling of SP-126. Docket pending |
+| SP-153 | The Hose Age Band — heat-aging band for washer hoses | P | — | F150-049. Buildable to test. Docket pending |
+| SP-154 | The Lippage Light — tile lippage read from shadow length | P | — | F150-061. Buildable to test. Fix: light separate from the camera. Docket pending |
+| SP-155 | The Shingle Lift Tab — witness for shingle uplift | P | — | F150-077. Buildable to test. Docket pending |
+| SP-156 | The Fuel Clock — temperature-weighted fuel-can label | P | — | F150-109. Buildable to test. Docket pending |
+| SP-157 | The Ravel Pin — calibrated scratch pin for saw-cut timing | P | — | F150-111. Buildable to test. Docket pending |
+| SP-158 | The Sheen Card — blotter card for bleed water | P | — | F150-112. Buildable now. Docket pending |
+| SP-159 | The Tip Tell — range anti-tip engagement flag | P | — | F150-146. Buildable now. Closest prior art US 5,624,098 (expired). Docket pending |
+| SP-160 | The Plume Ledger — color-shift coupon for thruster plume deposit | P | — | S100-004. Speculative. Docket pending |
+| SP-161 | The Graveyard Mark — marker revealed at a satellite's end of life | P | — | S100-014. Speculative. Fix: coded retroreflector and a cold-latch trigger. Docket pending |
+| SP-162 | The Tide Gauge Moon — liquid-level settlement tube for a lunar foundation | P | — | S100-032. Buildable to test. Fix: buried, read at matched temperatures. Docket pending |
+| SP-163 | The Ribbon Map — tuft grid that maps cabin airflow in microgravity | P | — | S100-040. Speculative. Docket pending |
+| SP-164 | The Reentry Tag — survivable ownership plate for debris | P | — | S100-044. Speculative. Fix: titanium or ceramic, not tungsten. Docket pending |
+| SP-165 | The Warm Trap — thermocapillary bubble trap for coolant loops | P | — | S100-066. Speculative. Docket pending |
+| SP-166 | The Array Probe — idle solar-array string swept as a Langmuir probe | P | — | S100-070. Speculative. Docket pending |
+| SP-167 | The Ejecta Grid — graded frangible tabs that map landing ejecta | P | — | S100-072. Speculative. Docket pending |
+| SP-168 | The Ionic Bubble — ionic-liquid bubble leak check in vacuum | P | — | S100-074. Buildable to test. Fix: degassed liquid, kept off connectors. Docket pending |
+| SP-169 | The Glow Dye — fluorescent tracer for spacecraft coolant leaks | P | — | S100-075. Speculative. Gate: ammonia compatibility first. Docket pending |
+| SP-170 | The Wet Whipple — Whipple shield with a water-bladder rear wall | P | — | S100-076. Speculative. Docket pending |
+| SP-171 | The Drain-Back Loop — lunar water loop that drains to a buried tank | P | — | S100-079. Buildable to test. Docket pending |
+| SP-172 | The Blast Lid — instrument covers that close for incoming landers | P | — | S100-082. Buildable to test. Docket pending |
+| SP-173 | The Red Charge — Mars CO2 heat pump topped up from the air | P | — | S100-084. Speculative. Fix: purified CO2. Docket pending |
+| SP-174 | The Brine Loop — Mars perchlorate brine as antifreeze | P | — | S100-089. Speculative. Loop stays outside the crew volume. Docket pending |
+| SP-175 | The Outrigger — spring outriggers that widen a lander's stance | P | — | S100-093. Buildable to test. Docket pending |
+| SP-176 | The Draft Keeper — flue heat bank that holds draft at die-down | P | — | S100-094. Buildable to test. Fix: non-combustible store. Docket pending |
+| SP-177 | The Moon Broom — gas puff with a facing catcher for vacuum dust | P | — | S100-095. Buildable to test. Fix: adhesive or electrostatic catcher. Docket pending |
+| SP-178 | The Moon Cadweld — exothermic splicing of lunar power cables | P | — | S100-097. Buildable to test. Docket pending |
+
+**Engineering ceiling: SP-178. Next free number: SP-179.** SP-117,
 SP-118 and SP-125 must never be reissued. SP-100 is reserved.
+
+Thirteen more ideas from the same runs were checked and not entered, so no
+number was issued to them. The addendum of 13 Dec 2026 lists each with its
+reason.
 
 ---
 
@@ -357,6 +410,7 @@ their founding-art names. Rows without a file are kept by number only.
 | Addendum Rev 8 (first issue) | `Forester_Master_Register_Addendum_Rev8_3Sep2026_FIRST-ISSUE_SUPERSEDED-SAME-DAY (A-tier 001-007 only).pdf` | Superseded the same day |
 | Buildability Triage Rev 1 | `Forester_Buildability_Triage_Rev1_3Sep2026_PUBLIC-ISSUE_6Dec2026.pdf` | Sorts the register by what can go on a bench. Public issue |
 | Addendum of 8 Dec 2026 | `Forester_Master_Register_Addendum_8Dec2026_SP-126_to_SP-145.pdf` | Enters SP-126 to SP-145 and records the withdrawal of SP-125 |
+| Addendum of 13 Dec 2026 | `Forester_Master_Register_Addendum_13Dec2026_SP-146_to_SP-178.pdf` | Enters SP-146 to SP-178 and records the thirteen ideas checked and not entered |
 | Master Register Rev 5, Rev 6; addenda of 10 Sep and 14 Sep 2026 | — | Held in the private record: they carry commercial content. Their engineering entries are in the tables above |
 
 ---
@@ -378,7 +432,7 @@ their founding-art names. Rows without a file are kept by number only.
 ## Open items
 
 1. **A public-safe register consolidation is owed.** It will carry SP-099 to
-   SP-145 without commercial content and record this release. The withdrawal
+   SP-178 without commercial content and record this release. The withdrawal
    of SP-125 was entered by the addendum of 8 Dec 2026.
 2. **Current revisions not yet in the source folder.** Issued, with a current
    revision that has not reached the repository: SP-063, SP-069, SP-070,
@@ -397,6 +451,11 @@ their founding-art names. Rows without a file are kept by number only.
 8. **Scope check for SP-136 and SP-143.** Both turn heat-stress research into
    actions. The inventor rules whether they fall under the medical exclusion;
    if either does, it is stamped `WITHDRAWN` and its number is never reissued.
+9. **Engineering dockets for SP-146 to SP-178.** Each is a register line only;
+   its docket is pending.
+10. **SP-135 The Crest.** The 13 Dec 2026 check found that a base-pan ice
+    recorder only works as The Crest set in a heat pump's base pan. Whether to
+    add that application line to SP-135 is the inventor's call.
 
 ---
 

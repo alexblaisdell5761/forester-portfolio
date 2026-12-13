@@ -11,9 +11,9 @@ An open-source register of patent-format design documents by Alex Blaisdell.
 | `dockets/` | Register-numbered engineering dockets — physics-limited revisions — 72 files |
 | `dockets/founding-series/` | The founding art: `STERLING_PHOENIX_###` documents as filed in February and March 2026 — 46 files |
 | `support/` | The PIL line, the VDCCS set, a bench test log and a declaration — 9 files |
-| `register/` | The Master Register, its addenda, and the buildability triage — 7 files |
+| `register/` | The Master Register, its addenda, and the buildability triage — 8 files |
 
-134 documents in all. [`INDEX.md`](INDEX.md) lists every one of them against
+135 documents in all. [`INDEX.md`](INDEX.md) lists every one of them against
 its register number; [`CHANGELOG.md`](CHANGELOG.md) records how the register
 and this repository got here.
 
@@ -62,7 +62,7 @@ Stamps: `P` Proposed · `F` Finished on the stated core · `S` Story ·
 `Q` Quarantine · `Á` Autobiography (never stamped) · `RESERVED` ·
 `WITHDRAWN` · `DOCUMENTATION` · `RETIRED`.
 
-- **Engineering ceiling: SP-145. Next free number: SP-146.**
+- **Engineering ceiling: SP-178. Next free number: SP-179.**
 - SP-117, SP-118 and SP-125 are retired and must never be reissued.
 - SP-100 (The Bay) is reserved, not drafted.
 
