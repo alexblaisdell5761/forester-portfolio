@@ -138,6 +138,23 @@ numbering collisions where the Family Tree had flagged two.
 
 ## Repository history
 
+### 13 Dec 2026 — SP-127 The Sounding Rev 2 filed
+
+**Added** `SP-127_The_Sounding_Rev2_13Dec2026.docx` to `dockets/`; Rev 1 stays
+as filed. Rev 2 carries a prior-art note dated 13 Dec 2026: pulse-echo location
+of faults in ventilation ducts was published in 1996 (de Salis and Oldham,
+Inter-Noise 96; de Salis, Oldham and Levermore, CIBSE/ASHRAE 1996), and
+US 5,092,161 (expired) places duct leaks and blockages from where a pulse trace
+first departs from a reference trace. The number and stamp stand. The grade
+falls from A to C, and the claims narrow to the sealed register adapter and its
+use. Rev 2 also corrects range for air temperature, warns that the boot's own
+echo can hide a fault at the register, and restates resolution as about
+9–17 cm. US 11,668,819 B1 (Hydro-Québec, 2023) is named as an active patent to
+read before any product use.
+
+**Counts.** 136 documents: 73 in `dockets/`, 46 in `dockets/founding-series/`,
+9 in `support/`, 8 in `register/`.
+
 ### 13 Dec 2026 — Addendum SP-146 to SP-178 filed
 
 **Added** the register addendum of 13 Dec 2026 to `register/`. It enters

@@ -215,7 +215,7 @@ revision note listing the changes. None has been bench-tested.
 | No. | Title | Stamp / status | File(s) | Notes |
 | :-- | :-- | :-- | :-- | :-- |
 | SP-126 | The Pitch — blower blade-pass tone read by phone | P | `SP-126_The_Pitch_Rev1_8Dec2026.docx` | Grade A. Read Google US 9,092,040 claim 1 before relying on it |
-| SP-127 | The Sounding — chirp echoes locate duct-branch faults | P | `SP-127_The_Sounding_Rev1_8Dec2026.docx` | Grade A |
+| SP-127 | The Sounding — chirp echoes locate duct-branch faults | P | `SP-127_The_Sounding_Rev1_8Dec2026.docx`<br>`SP-127_The_Sounding_Rev2_13Dec2026.docx` | Rev 2 (13 Dec 2026) governs. Grade C, lowered from A: pulse-echo fault location in ventilation ducts was published in 1996, so the claims narrow to the sealed register adapter |
 | SP-128 | The Collar — flare-joint leak witness with a latching flag | P | `SP-128_The_Collar_Rev1_8Dec2026.docx` | Grade B. Rev 1 adds a relief valve that holds the chamber near 20 kPa |
 | SP-129 | The Chopper — phone barometer switched between port and room | P | `SP-129_The_Chopper_Rev1_8Dec2026.docx` | Grade B |
 | SP-130 | The Echo — acoustic pulse sizes a line set and finds kinks | P | `SP-130_The_Echo_Rev1_8Dec2026.docx` | Grade B. A charged line needs a pressure-rated transducer; active AcousticEye patents to read |

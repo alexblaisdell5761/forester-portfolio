@@ -8,12 +8,12 @@ An open-source register of patent-format design documents by Alex Blaisdell.
 
 | Path | Contents |
 | :-- | :-- |
-| `dockets/` | Register-numbered engineering dockets — physics-limited revisions — 72 files |
+| `dockets/` | Register-numbered engineering dockets — physics-limited revisions — 73 files |
 | `dockets/founding-series/` | The founding art: `STERLING_PHOENIX_###` documents as filed in February and March 2026 — 46 files |
 | `support/` | The PIL line, the VDCCS set, a bench test log and a declaration — 9 files |
 | `register/` | The Master Register, its addenda, and the buildability triage — 8 files |
 
-135 documents in all. [`INDEX.md`](INDEX.md) lists every one of them against
+136 documents in all. [`INDEX.md`](INDEX.md) lists every one of them against
 its register number; [`CHANGELOG.md`](CHANGELOG.md) records how the register
 and this repository got here.
 
